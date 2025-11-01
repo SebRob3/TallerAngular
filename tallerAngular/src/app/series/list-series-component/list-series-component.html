@@ -1,0 +1,41 @@
+<div class="container-fluid">
+  <div class="row">
+    <div class="col-6">
+      <table class="table">
+        <thead>
+          <tr>
+            <th scope="col">#</th>
+            <th scope="col">Name</th>
+            <th scope="col">Channel</th>
+            <th scope="col">Seasons</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (s of series; track s) {
+          <tr>
+            <td scope="row">{{ s.id }}</td>
+            <td href="#" (click)="getSelectedSerie(s)" class="nameTable">{{ s.name }}</td>
+            <td>{{ s.channel }}</td>
+            <td>{{ s.seasons }}</td>
+          </tr>
+          }
+        </tbody>
+      </table>
+      <div class="h5" id="average">Average Seasons: {{ seasonAvg }}</div>
+    </div>
+    <div class="col-6">
+      @if(descriptionSerie) {
+      <div class = "description">
+        <div class="card" style="width: 18rem;">
+          <img src="{{descriptionSerie.image}}" class="card-img-top" alt="{{descriptionSerie.name}}">
+          <div class="card-body">
+            <h5 class="card-title">{{descriptionSerie.name}}</h5>
+            <p class="card-text">{{descriptionSerie.description}}</p>
+            <a href="{{descriptionSerie.webpage}}">{{descriptionSerie.webpage}}</a>
+          </div>
+        </div>
+      </div>
+      }
+    </div>
+  </div>
+</div>

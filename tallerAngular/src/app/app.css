@@ -1,0 +1,11 @@
+.header {
+    background-color: rgb(53, 168, 255);
+    padding: 16px;
+}
+.header h1 {
+    color: white;
+    display: inline;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 10px;
+    vertical-align: middle;
+}
